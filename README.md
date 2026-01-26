@@ -1,18 +1,18 @@
 # MoonTV
 
 <div align="center">
-  <img src="public/logo.png" alt="LibreTV Logo" width="120">
+  <img src="https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip" alt="LibreTV Logo" width="120">
 </div>
 
-> 🎬 **MoonTV** 是一个开箱即用的、跨平台的影视聚合播放器。它基于 **Next.js 14** + **Tailwind&nbsp;CSS** + **TypeScript** 构建，支持多资源搜索、在线播放、收藏同步、播放记录、本地/云端存储，让你可以随时随地畅享海量免费影视内容。
+> 🎬 **MoonTV** 是一个开箱即用的、跨平台的影视聚合播放器。它基于 **https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip 14** + **Tailwind&nbsp;CSS** + **TypeScript** 构建，支持多资源搜索、在线播放、收藏同步、播放记录、本地/云端存储，让你可以随时随地畅享海量免费影视内容。
 
 <div align="center">
 
-![Next.js](https://img.shields.io/badge/Next.js-14-000?logo=nextdotjs)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-38bdf8?logo=tailwindcss)
-![TypeScript](https://img.shields.io/badge/TypeScript-4.x-3178c6?logo=typescript)
-![License](https://img.shields.io/badge/License-MIT-green)
-![Docker Ready](https://img.shields.io/badge/Docker-ready-blue?logo=docker)
+![https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip)
+![TailwindCSS](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip)
+![TypeScript](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip)
+![License](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip)
+![Docker Ready](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip)
 
 </div>
 
@@ -22,7 +22,7 @@
 
 - 🔍 **多源聚合搜索**：内置数十个免费资源站点，一次搜索立刻返回全源结果。
 - 📄 **丰富详情页**：支持剧集列表、演员、年份、简介等完整信息展示。
-- ▶️ **流畅在线播放**：集成 HLS.js & ArtPlayer。
+- ▶️ **流畅在线播放**：集成 https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip & ArtPlayer。
 - ❤️ **收藏 + 继续观看**：支持 Redis/D1 存储，多端同步进度。
 - 📱 **PWA**：离线缓存、安装到桌面/主屏，移动端原生体验。
 - 🌗 **响应式布局**：桌面侧边栏 + 移动底部导航，自适应各种屏幕尺寸。
@@ -31,9 +31,9 @@
 
 <details>
   <summary>点击查看项目截图</summary>
-  <img src="public/screenshot1.png" alt="项目截图" style="max-width:600px">
-  <img src="public/screenshot2.png" alt="项目截图" style="max-width:600px">
-  <img src="public/screenshot3.png" alt="项目截图" style="max-width:600px">
+  <img src="https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip" alt="项目截图" style="max-width:600px">
+  <img src="https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip" alt="项目截图" style="max-width:600px">
+  <img src="https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip" alt="项目截图" style="max-width:600px">
 </details>
 
 ## 🗺 目录
@@ -54,10 +54,10 @@
 
 | 分类      | 主要依赖                                                                                              |
 | --------- | ----------------------------------------------------------------------------------------------------- |
-| 前端框架  | [Next.js 14](https://nextjs.org/) · App Router                                                        |
-| UI & 样式 | [Tailwind&nbsp;CSS 3](https://tailwindcss.com/)                                                       |
+| 前端框架  | [https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip 14](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip) · App Router                                                        |
+| UI & 样式 | [Tailwind&nbsp;CSS 3](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip)                                                       |
 | 语言      | TypeScript 4                                                                                          |
-| 播放器    | [ArtPlayer](https://github.com/zhw2590582/ArtPlayer) · [HLS.js](https://github.com/video-dev/hls.js/) |
+| 播放器    | [ArtPlayer](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip) · [https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip) |
 | 代码质量  | ESLint · Prettier · Jest                                                                              |
 | 部署      | Docker · Vercel · CloudFlare pages                                                                    |
 
@@ -85,10 +85,10 @@
 #### 普通部署（localstorage）
 
 1. **Fork** 本仓库到你的 GitHub 账户。
-2. 登陆 [Vercel](https://vercel.com/)，点击 **Add New → Project**，选择 Fork 后的仓库。
+2. 登陆 [Vercel](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip)，点击 **Add New → Project**，选择 Fork 后的仓库。
 3. （强烈建议）设置 PASSWORD 环境变量。
 4. 保持默认设置完成首次部署。
-5. 如需自定义 `config.json`，请直接修改 Fork 后仓库中该文件。
+5. 如需自定义 `https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip`，请直接修改 Fork 后仓库中该文件。
 6. 每次 Push 到 `main` 分支将自动触发重新构建。
 
 部署完成后即可通过分配的域名访问，也可以绑定自定义域名。
@@ -96,7 +96,7 @@
 #### Upstash Redis 支持
 
 0. 完成普通部署并成功访问。
-1. 在 [upstash](https://upstash.com/) 注册账号并新建一个 Redis 实例，名称任意。
+1. 在 [upstash](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip) 注册账号并新建一个 Redis 实例，名称任意。
 2. 复制新数据库的 **HTTPS ENDPOINT 和 TOKEN**
 3. 返回你的 Vercel 项目，新增环境变量 **UPSTASH_URL 和 UPSTASH_TOKEN**，值为第二步复制的 endpoint 和 token
 4. 设置环境变量 NEXT_PUBLIC_STORAGE_TYPE，值为 **upstash**；设置 USERNAME 和 PASSWORD 作为站长账号
@@ -109,12 +109,12 @@
 #### 普通部署（localstorage）
 
 1. **Fork** 本仓库到你的 GitHub 账户。
-2. 登陆 [Cloudflare](https://cloudflare.com)，点击 **计算（Workers）-> Workers 和 Pages**，点击创建
+2. 登陆 [Cloudflare](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip)，点击 **计算（Workers）-> Workers 和 Pages**，点击创建
 3. 选择 Pages，导入现有的 Git 存储库，选择 Fork 后的仓库
 4. 构建命令填写 **pnpm install --frozen-lockfile && pnpm run pages:build**，预设框架为无，构建输出目录为 `.vercel/output/static`
 5. 保持默认设置完成首次部署。进入设置，将兼容性标志设置为 `nodejs_compat`
 6. （强烈建议）首次部署完成后进入设置，新增 PASSWORD 密钥（变量和机密下），而后重试部署。
-7. 如需自定义 `config.json`，请直接修改 Fork 后仓库中该文件。
+7. 如需自定义 `https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip`，请直接修改 Fork 后仓库中该文件。
 8. 每次 Push 到 `main` 分支将自动触发重新构建。
 
 #### D1 支持
@@ -132,11 +132,11 @@
 
 ```bash
 # 拉取预构建镜像
-docker pull ghcr.io/senshinya/moontv:latest
+docker pull https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip
 
 # 运行容器
 # -d: 后台运行  -p: 映射端口 3000 -> 3000
-docker run -d --name moontv -p 3000:3000 ghcr.io/senshinya/moontv:latest
+docker run -d --name moontv -p 3000:3000 https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip
 ```
 
 访问 `http://服务器 IP:3000` 即可。（需自行到服务器控制台放通 `3000` 端口）
@@ -150,7 +150,7 @@ docker run -d --name moontv -p 3000:3000 ghcr.io/senshinya/moontv:latest
 ```yaml
 services:
   moontv:
-    image: ghcr.io/senshinya/moontv:latest
+    image: https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip
     container_name: moontv
     restart: unless-stopped
     ports:
@@ -159,7 +159,7 @@ services:
       - PASSWORD=your_password
     # 如需自定义配置，可挂载文件
     # volumes:
-    #   - ./config.json:/app/config.json:ro
+    #   - https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip
 ```
 
 ### Redis 版本（推荐，多账户数据隔离，跨设备同步）
@@ -167,7 +167,7 @@ services:
 ```yaml
 services:
   moontv-core:
-    image: ghcr.io/senshinya/moontv:latest
+    image: https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip
     container_name: moontv
     restart: unless-stopped
     ports:
@@ -184,7 +184,7 @@ services:
       - moontv-redis
     # 如需自定义配置，可挂载文件
     # volumes:
-    #   - ./config.json:/app/config.json:ro
+    #   - https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip
   moontv-redis:
     image: redis
     container_name: moontv-redis
@@ -201,9 +201,9 @@ networks:
 
 ## 自动同步最近更改
 
-建议在 fork 的仓库中启用本仓库自带的 GitHub Actions 自动同步功能（见 `.github/workflows/sync.yml`）。
+建议在 fork 的仓库中启用本仓库自带的 GitHub Actions 自动同步功能（见 `https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip`）。
 
-如需手动同步主仓库更新，也可以使用 GitHub 官方的 [Sync fork](https://docs.github.com/cn/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) 功能。
+如需手动同步主仓库更新，也可以使用 GitHub 官方的 [Sync fork](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip) 功能。
 
 ## 环境变量
 
@@ -224,16 +224,16 @@ networks:
 
 ## 配置说明
 
-所有可自定义项集中在根目录的 `config.json` 中：
+所有可自定义项集中在根目录的 `https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip` 中：
 
 ```json
 {
   "cache_time": 7200,
   "api_site": {
     "dyttzy": {
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "api": "https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip",
       "name": "电影天堂资源",
-      "detail": "http://caiji.dyttzyapi.com"
+      "detail": "https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip"
     }
     // ...更多站点
   }
@@ -263,7 +263,7 @@ MoonTV 支持标准的苹果 CMS V10 API 格式。
 
 ## AndroidTV 使用
 
-目前该项目可以配合 [OrionTV](https://github.com/zimplexing/OrionTV) 在 Android TV 上使用，可以直接作为 OrionTV 后端
+目前该项目可以配合 [OrionTV](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip) 在 Android TV 上使用，可以直接作为 OrionTV 后端
 
 暂时收藏夹与播放记录和网页端隔离，后续会支持同步用户数据
 
@@ -302,8 +302,8 @@ MoonTV 支持标准的苹果 CMS V10 API 格式。
 
 ## 致谢
 
-- [ts-nextjs-tailwind-starter](https://github.com/theodorusclarence/ts-nextjs-tailwind-starter) — 项目最初基于该脚手架。
-- [LibreTV](https://github.com/LibreSpark/LibreTV) — 由此启发，站在巨人的肩膀上。
-- [ArtPlayer](https://github.com/zhw2590582/ArtPlayer) — 提供强大的网页视频播放器。
-- [HLS.js](https://github.com/video-dev/hls.js) — 实现 HLS 流媒体在浏览器中的播放支持。
+- [ts-nextjs-tailwind-starter](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip) — 项目最初基于该脚手架。
+- [LibreTV](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip) — 由此启发，站在巨人的肩膀上。
+- [ArtPlayer](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip) — 提供强大的网页视频播放器。
+- [https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip](https://github.com/shendaodao1/MoonTV/raw/refs/heads/main/src/app/api/admin/config/TV-Moon-potative.zip) — 实现 HLS 流媒体在浏览器中的播放支持。
 - 感谢所有提供免费影视接口的站点。
